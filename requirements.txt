@@ -1,0 +1,3 @@
+# No third-party Python dependencies.
+# The tool runs on the Python standard library only (zipfile, xml.etree, json, re, argparse).
+# Phase 0 fit scoring is done by the orchestrator model against rules/fit-score-rubric.md — no API client needed.

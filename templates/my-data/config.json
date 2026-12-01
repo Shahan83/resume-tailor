@@ -1,0 +1,16 @@
+{
+  "candidate_file_name": "Tailored_Resume",
+  "headline": "",
+  "style": {
+    "skills_min": 0,
+    "skills_max": 40,
+    "max_bullets_per_role": 0,
+    "free_bullet_budget": 3,
+    "ban_em_dash": true,
+    "ban_hyphenated_compounds": false,
+    "allowed_hyphens": [],
+    "banned_words": []
+  },
+  "product_rules": [],
+  "banned_skills": []
+}
